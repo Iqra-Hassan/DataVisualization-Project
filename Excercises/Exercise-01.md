@@ -2,7 +2,7 @@
 - [x] I have read the fixed rules of the Learning Agreement.
 - [x] I have read the levels of use (Encouraged, Allowed, Restricted) for each phase: Find, Clean, Analyze, Visualize, Present.
 
-2.
+2. The AI tools I plan to use
 | AI tool (and model, if known) | Phase | Task | Level in the Learning Agreement |
 | ChatGPT (GPT-6) | Find | Suggest possible research questions and explain how to find relevant datasets. | Allowed |
 | ChatGPT (GPT-6) | Clean | Explain errors and suggest data-cleaning steps. | Encouraged / Allowed |
@@ -10,7 +10,7 @@
 | ChatGPT (GPT-6) | Visualize | Suggest suitable chart types and help with visualization code. | Encouraged / Allowed |
 | ChatGPT (GPT-6) | Present | Correct grammar and improve the clarity of my report. | Encouraged |
 
-4. How I will keep track of my conversations
+3. How I will keep track of my conversations
 - [x] As links to the conversations
 - [x] As exports saved in my repository
  Where in my repository: AI-Conversations
