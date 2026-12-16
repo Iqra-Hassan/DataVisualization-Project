@@ -1,3 +1,6 @@
+Cleaning log. Started 15 December 2026.
+Raw data: raw-data/educ_uoe_grad02_page_linear_2_0.csv, unchanged. All changes below were made in a working copy (working-copy.xlsx).
+
 Key: sex = F (females) or M (males); geo = EU27_2020 (EU-27 from 2020) or IT (Italy); OBS_FLAG = d (definition differs), p (provisional); OBS_VALUE = number of graduates.
 
 
