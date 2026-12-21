@@ -24,7 +24,7 @@ Checklist results (pill M5.02):
 |---|---|---|
 | 1 | Structure | One row per observation, one column per variable. Extra columns removed (step 1). |
 | 2 | Type and format | All values are whole numbers. No change needed. |
-| 3 | Measuring conventions | Counts of graduates (completed programmes). No change needed. |
+| 3 | Measuring conventions | Counts of persons; no decimals, commas or dates. No change needed. |
 | 4 | NULL values | 2 missing rows added (step 2). 2 zeros treated as missing (step 3). All missing values are now empty cells. |
 | 5 | Multiple values in a cell | None. |
 | 6 | Spelling and wording | Each code F01-F10 always has the same name. No change needed. |
@@ -64,4 +64,4 @@ The total did not change, because the 2 removed values were 0 and the 2 added ro
 - Italy Services 2016 and 2017 are unusually low compared with the neighbouring years (males: 428 and 531, against 4,493 in 2014 and 5,786 in 2018). The cause is not known. They are kept as published, and they do not affect Q2 (2024) or Q3 (F05-F07).
 - Change of method: ISCED-F 2013 was first used in the 2014/15 school year, so 2014 may compare less well. In the original file, 86 values are flagged d(definition differs) and 20 p (provisional, may be revised).
 - Eurostat's metadata says that EU totals are sometimes estimated.
-- The data count completed programmes, not people: one person with two qualifications can be counted twice.
+- Eurostat's metadata says that how many students receive more than one qualification differs between countries, so countries are not perfectly comparable.
