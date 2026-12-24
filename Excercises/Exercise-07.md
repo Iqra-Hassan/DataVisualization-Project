@@ -21,7 +21,7 @@ The log
 
 Summary
 
-8 tests: 3 paper sketches and 4 charts, made with two tools (Datawrapper and Flourish).
+7 tests: 3 paper sketches and 4 charts, made with two tools (Datawrapper and Flourish).
 
 Kept for the project work: test 4 (Q1, Datawrapper), test 5 (Q2, Datawrapper) and test 6 (Q3, Flourish).
 
