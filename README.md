@@ -8,3 +8,4 @@ Where to find everything
 | Analysis steps and formulas | `analysis-log.md` |
 | Cleaning report | `Excercises/Exercise-04-cleaning-report.md` |
 | AI conversations | `ai-conversations/` |
+| My sketches and charts, before and after the accessibility check | `Charts/` |
