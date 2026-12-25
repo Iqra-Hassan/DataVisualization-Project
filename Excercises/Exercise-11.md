@@ -12,7 +12,8 @@ b. Contrast:
 
 | Pair (each part against the colour next to it) | Colours | Ratio | Reference (WCAG) | Result |
 |---|---|---|---|---|
-| Title and field names on white | #181818 on #FFFFFF | 17.76 | 4.5 | Passes |
+| Title on white | #000000 on #FFFFFF | 21 | 4.5 | Passes |
+| Description and field names on white | #181818 on #FFFFFF | 17.76 | 4.5 | Passes |
 | Note at the bottom on white | #656565 on #FFFFFF | 5.83 | 4.5 | Passes |
 | Years on white | #333333 on #FFFFFF | 12.63 | 4.5 | Passes |
 | Blue line (ICT) on white | #1D4ED8 on #FFFFFF | 6.70 | 3 | Passes |
@@ -56,7 +57,8 @@ b. Contrast
 
 | Pair (each part against the colour next to it)| Colours | Ratio | Reference (WCAG)| Result |
 |---|---|---|---|---|
-| Title and field names on white | #181818 on #FFFFFF | 17.76 | 4.5 | Passes |
+| Title on white | #000000 on #FFFFFF | 21 | 4.5 | Passes |
+| Description and field names on white | #181818 on #FFFFFF | 17.76 | 4.5 | Passes |
 | Note at the bottom on white | #656565 on #FFFFFF | 5.83 | 4.5 | Passes |
 | Grey bars (rest of the EU-27) on white, before | #BCBCBC on #FFFFFF | 1.9 | 3 | Does not pass |
 | Grey bars on white, after | #767676 on #FFFFFF | 4.54 | 3 | Passes |
