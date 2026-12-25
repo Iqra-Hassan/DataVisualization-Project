@@ -94,6 +94,7 @@ Chart 3 · Women are still only about one third of STEM graduates
 a. The chart
 
 Before the check: 
+
 ![Line chart: share of women among STEM graduates in the EU-27, 2014 to 2024, before the check](../Charts/Q3-flourish.png)
 
 b. Contrast
@@ -122,6 +123,7 @@ e. What I changed
 I made the grey lines and their names darker, because they were too light on white.
 
 After the check:
+
 ![Line chart: share of women among STEM graduates in the EU-27, 2014 to 2024, after the check](../Charts/Q3-updated.png)
  
 
