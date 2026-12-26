@@ -18,7 +18,7 @@ What I looked at: the columns, the number of rows, the zeros, the flags and poss
 | Flags d (86 values) and p (20 values) | 3. Measuring conventions: keep and note | 3 |
 | Possible duplicates | 8. Duplicates | 4 |
 
-Checklist results (pill M5.02):
+Checklist results
 
 | # | Item | Result |
 |---|---|---|
